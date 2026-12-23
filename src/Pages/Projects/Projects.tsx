@@ -18,8 +18,24 @@ import neatoScannedImage from "./images/neato-scanned-image-thumbnail.png";
 import zkiliImage from "./images/zkili-thumbnail.png";
 import wardogsArtilleryImage from "./images/wardogs-artillery-thumbnail.png";
 import olmPetImage from "./images/olm-pet-thumbnail.png";
+import grandTheftOmroepImage from "./images/grand-theft-omroep-thumbnail.png";
+import tinyfolkImage from "./images/tinyfolk-thumbnail.png";
 
 const projects = [
+    {
+        title: "GTA 7: Grand Theft Omroep",
+        description:
+            "A free multiplayer open world game in the browser, set in Hilversum. Drive, fly, shoot and escape the police together with other players.",
+        image: grandTheftOmroepImage,
+        url: "https://grandtheftomroep.stream/"
+    },
+    {
+        title: "Tinyfolk",
+        description:
+            "Free and open source tool that turns every Claude Code agent into a little character in a tiny 2D or 3D world, so you can see who is working, who is done and who needs you.",
+        image: tinyfolkImage,
+        url: "https://tinyfolk.dev/"
+    },
     {
         title: "WARDOGS Artillery Calculator",
         description:
